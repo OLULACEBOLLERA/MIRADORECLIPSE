@@ -355,7 +355,7 @@ function compassLabel(deg) {
 
 /* =========================================================
    POSICIÓN SOLAR REAL (fórmulas astronómicas estándar)
-========================================================= */
+========================================================== */
 var RAD = Math.PI / 180, DAY_MS = 86400000, J1970 = 2440588, J2000 = 2451545, OBLIQUITY = RAD * 23.4397;
 function toJulian(d) { return d.getTime() / DAY_MS - 0.5 + J1970; }
 function toDays(d) { return toJulian(d) - J2000; }
